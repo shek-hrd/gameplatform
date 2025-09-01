@@ -1,0 +1,25 @@
+{
+  "name": "multiplayer-game-platform",
+  "version": "1.0.0",
+  "description": "A multiplayer online game platform with classic 2D game avatars",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "platform",
+    "websocket",
+    "2d"
+  ],
+  "author": "Game Platform Developer",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

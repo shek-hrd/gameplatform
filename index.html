@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplayer Game Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div id="zoomIndicator">Zoom: 1%</div>
+            <div id="instructionOverlay" class="overlay">
+                <h2>Welcome to the Game Platform</h2>
+                <p>1. First click anywhere to zoom in to that area (10% view)</p>
+                <p>2. Second click to spawn your avatar</p>
+                <p>3. Left click to teleport your avatar</p>
+                <p>4. Right click to change avatar type</p>
+                <p>5. Use mouse wheel to zoom in/out</p>
+                <button id="startGame">Start Game</button>
+            </div>
+            <div id="avatarSelector" class="overlay hidden">
+                <h3>Select Avatar</h3>
+                <div id="avatarGrid">
+                    <div class="avatar-option" data-type="ball">Ball (Bounce)</div>
+                    <div class="avatar-option" data-type="pacman">Pac-Man</div>
+                    <div class="avatar-option" data-type="mario">Mario</div>
+                    <div class="avatar-option" data-type="sonic">Sonic</div>
+                    <div class="avatar-option" data-type="tetris">Tetris Block</div>
+                    <div class="avatar-option" data-type="snake">Snake Head</div>
+                    <div class="avatar-option" data-type="frogger">Frogger</div>
+                    <div class="avatar-option" data-type="asteroid">Asteroid Ship</div>
+                    <div class="avatar-option" data-type="centipede">Centipede</div>
+                    <div class="avatar-option" data-type="pong">Pong Paddle</div>
+                </div>
+                <button id="closeSelector">Close</button>
+            </div>
+        </div>
+        <div id="connectionStatus">Connecting...</div>
+    </div>
+    
+    <script src="js/gameEngine.js"></script>
+    <script src="js/avatars.js"></script>
+    <script src="js/multiplayer.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
